@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    background-color: rgb(7, 7, 31);
+}
+
+.logo {
+    padding: 10px;
+    margin: 10px;
+}
+
+.menu,
+.logo {
+    background-color: rgb(3, 3, 20);
+
+    margin: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+
+    color: white;
+    border: .90px solid rgb(3, 3, 36);
+    z-index: 1;
+}
+
+.menu ul {
+    display: flex;
+    list-style-type: none;
+}
+
+.menu ul li {
+    padding: 1%;
+    margin: 12px;
+    margin-left: 20px;
+    font-size: 1.3rem;
+    transition: 2s;
+
+
+}
+
+
+.menu ul li:hover {
+    background-color: rgb(6, 6, 253);
+    color: azure;
+    font-size: 1.4rem;
+    transform: scale(1.1);
+    transition: 1s;
+
+}
+
+
+.menu ul li a {
+    color: white;
+
+    text-decoration-line: none;
+}
+
+.menu .btn {
+    right: 0;
+    position: absolute;
+    display: flex;
+    margin-top: 10px;
+    margin-right: 20px;
+}
+
+.menu .btn button {
+    padding: 7px;
+}
+
+.items {
+
+    z-index: -1;
+    width: 100%;
+    height: 400px;
+    display: flex;
+}
+
+
+.intro,
+.myimg {
+    height: 350px;
+    width: 100%;
+}
+
+.sujalimg {
+    height: 280px;
+    border-radius: 106%;
+    position: absolute;
+    margin-left: -100px;
+    transition: 2s;
+    border: 3px solid yellow;
+    z-index: -1;
+
+
+}
+
+/*animation*/
+#animationtrans:hover {
+    border: none;
+    transform: scale(0.7);
+    transition: 2s;
+    border-radius: 700px;
+    padding: 20px;
+    position: absolute;
+    margin-left: -100px;
+}
+
+
+
+
+.myimg {
+
+    height: 350px;
+    width: 100%;
+    border-radius: 50%;
+
+}
+
+.intro h2 {
+    color: yellow;
+    margin-left: 70px;
+    position: absolute;
+    padding: 30px;
+    font-size: 1.8rem;
+    transition: 2s;
+
+
+}
+
+.intro h2:hover {
+    background-color: rgb(22, 22, 145);
+    transform: scale(0.8);
+    transition: 2s;
+    position: absolute;
+
+
+
+
+
+}
+
+.mypara {
+    font-size: 16px;
+    color: gray;
+    margin-top: 150px;
+    position: absolute;
+    margin-left: 100px;
+}
+
+
+.welcome {
+    margin-top: 60px;
+
+}
+
+
+.myimg {
+    margin-left: 500px;
+
+}
+
+.iconcontact {
+    font-size: 1rem;
+    margin-top: 100px;
+}
+
+.linkdin {
+    height: 50px;
+
+
+}
+
+.iconcontact {
+    display: flex;
+    margin-top: 150px;
+    margin-left: 90px;
+
+}
+
+.iconcontact li {
+    list-style: none;
+    margin: 8px;
+    padding: 8px;
+    transition: 2s;
+}
+
+
+.iconcontact li:hover {
+
+    background-color: aliceblue;
+    border-radius: 10px;
+    transform: scale(1.1);
+    transition: 2s;
+}
