@@ -206,39 +206,3 @@ body {
     transform: scale(1.1);
     transition: 2s;
 }
-
-
-#about {
-    padding: 80px 8%;
-    background: #111;
-    color: white;
-}
-
-.about-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-}
-
-.about-content {
-    flex: 1;
-}
-
-.about-content h1 {
-    font-size: 45px;
-}
-
-.about-content h1 span {
-    color: cyan;
-}
-
-.about-content h3 {
-    font-size: 25px;
-}
-
-.about-content p {
-    font-size: 17px;
-    line-height: 1.7;
-    color: #ccc;
-}
