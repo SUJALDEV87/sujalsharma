@@ -206,3 +206,27 @@ body {
     transform: scale(1.1);
     transition: 2s;
 }
+
+#about {
+    background-color: black;
+    margin: 2px;
+    border-radius: 7px;
+    color: aliceblue;
+
+
+}
+
+.abouthead {
+    padding: 20px;
+    font-size: 1.8rem;
+    color: yellow;
+}
+
+#about .para {
+    color: gray;
+    font-size: 20px;
+    margin: 10px;
+    word-spacing: 4px;
+    padding: 20px;
+    text-wrap-mode: wrap;
+}
