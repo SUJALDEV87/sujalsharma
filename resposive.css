@@ -7,6 +7,7 @@
 
 
 
+
     .items {
 
         margin-left: 0px;
@@ -77,7 +78,7 @@
 
 
         padding: 30px;
-        font-size: 1rem;
+        
         transition: 2s;
 
 
@@ -108,10 +109,7 @@
     }
 
 
-    .intro .guys {
-        font-size: 50px;
-    }
-
+    
 
     #about {
         margin-top: 40px;
