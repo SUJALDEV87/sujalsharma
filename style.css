@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
+
 }
 
 
@@ -21,10 +22,9 @@ body {
     margin: 10px;
 }
 
+
 .menu,
 .logo {
-    background-color: rgb(3, 3, 20);
-
     margin: 10px;
     border-radius: 20px;
     display: flex;
@@ -37,28 +37,38 @@ body {
     z-index: 1;
 }
 
+.menu {
+
+    box-shadow: rgba(155, 154, 154, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(50px);
+}
+
+
 .menu ul {
     display: flex;
     list-style-type: none;
 }
 
 .menu ul li {
-    padding: 1%;
+    padding: 1.1%;
     margin: 12px;
     margin-left: 20px;
     font-size: 1.3rem;
-    transition: 2s;
+    transition: 1s;
+    border-radius: 20px;
 
-
+    font-weight: bolder;
 }
 
 
 .menu ul li:hover {
-    background-color: rgb(6, 6, 253);
+    background-color: rgb(6, 6, 253) !important;
     color: azure;
-    font-size: 1.4rem;
+
     transform: scale(1.1);
     transition: 1s;
+    border-radius: 20px;
 
 }
 
@@ -100,7 +110,7 @@ body {
     height: 280px;
     border-radius: 106%;
     position: absolute;
-    margin-left: -100px;
+    margin-left: -10px;
     transition: 2s;
     border: 3px solid yellow;
     z-index: -1;
@@ -212,6 +222,7 @@ body {
     margin: 2px;
     border-radius: 7px;
     color: aliceblue;
+    z-index: 0;
 
 
 }
@@ -229,4 +240,5 @@ body {
     word-spacing: 6px;
     padding: 20px;
     text-wrap-mode: wrap;
+
 }
