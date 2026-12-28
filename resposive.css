@@ -29,9 +29,9 @@
 
     .menu ul li {
 
-
+margin:4px;
         margin-left: 0px;
-        font-size: 1.1rem;
+        font-size: 1rem;
         transition: 2s;
         width: 100%;
         font-weight: bold;
